@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Messages</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .navbar {
+      background-color: #212529;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 40px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar h2 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .main-content {
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .title {
+      color: #007bff;
+      margin-bottom: 20px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .message-card {
+      background: #fff;
+      border-left: 4px solid #007bff;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .message-card label {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    .message-card input,
+    .message-card textarea {
+      width: 100%;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 10px;
+      margin-bottom: 15px;
+      background-color: #fdfdfd;
+      font-size: 15px;
+    }
+
+    .message-card textarea {
+      resize: none;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .reply-btn,
+    .delete-btn {
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .reply-btn {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .reply-btn:hover {
+      background-color: #0069d9;
+    }
+
+    .delete-btn {
+      background-color: #dc3545;
+      color: white;
+    }
+
+    .delete-btn:hover {
+      background-color: #c82333;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 10px;
+      }
+
+      .main-content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>Admin Panel</h2>
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="blog.html">Blog</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="messages.html" class="active">Messages</a>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="container">
+      <h2 class="title">Manage Contact Messages</h2>
+
+      <div class="message-card">
+        <label>Name</label>
+        <input type="text" value="John Doe" readonly />
+
+        <label>Email</label>
+        <input type="text" value="johndoe@email.com" readonly />
+
+        <label>Subject</label>
+        <input type="text" value="Project Inquiry" readonly />
+
+        <label>Message</label>
+        <textarea rows="4" readonly>Hi! I would like to discuss a new website project.</textarea>
+
+        <div class="actions">
+          <button class="reply-btn">Reply</button>
+          <button class="delete-btn">Delete</button>
+        </div>
+      </div>
+
+      <div class="message-card">
+        <label>Name</label>
+        <input type="text" value="Jane Smith" readonly />
+
+        <label>Email</label>
+        <input type="text" value="janesmith@email.com" readonly />
+
+        <label>Subject</label>
+        <input type="text" value="Collaboration" readonly />
+
+        <label>Message</label>
+        <textarea rows="4" readonly>Would love to collaborate on your next project!</textarea>
+
+        <div class="actions">
+          <button class="reply-btn">Reply</button>
+          <button class="delete-btn">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

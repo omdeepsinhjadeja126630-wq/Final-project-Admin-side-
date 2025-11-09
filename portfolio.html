@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin - Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Admin Panel</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="messages.html">Messages</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h2 class="mb-4">Manage Portfolio Projects</h2>
+
+    <form>
+
+      <div class="project-item mb-4 p-3 bg-white rounded shadow">
+        <label for="projectTitle1" class="form-label">Project Title</label>
+        <input type="text" class="form-control mb-2" id="projectTitle1" value="Project One" />
+
+        <label for="projectDesc1" class="form-label">Description</label>
+        <textarea class="form-control mb-2" id="projectDesc1" rows="2">A responsive web design project.</textarea>
+
+        <label for="projectImg1" class="form-label">Image URL</label>
+        <input type="text" class="form-control" id="projectImg1" value="assets/project1.jpg" />
+      </div>
+
+      <div class="project-item mb-4 p-3 bg-white rounded shadow">
+        <label for="projectTitle2" class="form-label">Project Title</label>
+        <input type="text" class="form-control mb-2" id="projectTitle2" value="Project Two" />
+
+        <label for="projectDesc2" class="form-label">Description</label>
+        <textarea class="form-control mb-2" id="projectDesc2" rows="2">E-commerce website built with Bootstrap.</textarea>
+
+        <label for="projectImg2" class="form-label">Image URL</label>
+        <input type="text" class="form-control" id="projectImg2" value="assets/project2.jpg" />
+      </div>
+
+      <div class="project-item mb-4 p-3 bg-white rounded shadow">
+        <label for="projectTitle3" class="form-label">Project Title</label>
+        <input type="text" class="form-control mb-2" id="projectTitle3" value="Project Three" />
+
+        <label for="projectDesc3" class="form-label">Description</label>
+        <textarea class="form-control mb-2" id="projectDesc3" rows="2">Custom Tailwind CSS UI design.</textarea>
+
+        <label for="projectImg3" class="form-label">Image URL</label>
+        <input type="text" class="form-control" id="projectImg3" value="assets/project3.jpg" />
+      </div>
+
+      <button type="submit" class="btn btn-primary">Save Portfolio</button>
+    </form>
+  </main>
+
+</body>
+</html>
